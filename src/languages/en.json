@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "home": {
+      "title": "Home - Ludo Players",
+      "description": "Welcome to the home page of Ludo Players."
+    }
+  },
+  "footer": {
+    "getToKnowUs": "Get To Know Us",
+    "about": "About",
+    "developers": "Ludo Players for Developers",
+    "kids": "Ludo Players Kids",
+    "jobs": "Jobs",
+    "privacyAndTerms": "Privacy and Terms",
+    "privacyCenter": "Privacy Center",
+    "helpAndSupport": "Help and Support",
+    "faq": "FAQ",
+    "contact": "Contact"
+  },
+  "others": {
+    "popularThisWeek": "Popular this week",
+    "recentlyPlayed": "Recently played",
+    "whatAreYouPlayingToday": "What are you playing today?"
+  },
+  "categories": {
+    "twoPlayer": "2 Player Games",
+    "car": "Car Games",
+    "roblox": "Roblox Games",
+    "horror": "Horror Games",
+    "shooting": "Shooting Games",
+    "minecraft": "Minecraft Games",
+    "football": "Football Games",
+    "brainrot": "Brainrot Games",
+    "multiplayer": "Multiplayer Games",
+    "music": "Music Games",
+    "scary": "Scary Games",
+    "gta": "GTA Games",
+    "dressToImpress": "Dress to Impress Games",
+    "makeOver": "Makeover Games",
+    "makeUp": "Make Up Games",
+    "new": "New Games",
+    "cricket": "Cricket Games",
+    "cozy": "Cozy Games",
+    "racing": "Racing Games",
+    "girls": "Games for Girls",
+    "puzzle": "Puzzle Games",
+    "cooking": "Cooking Games",
+    "obby": "Obby Games",
+    "simulation": "Simulation Games",
+    "adventure": "Adventure Games",
+    "platform": "Platform Games",
+    "action": "Action Games",
+    "skill": "Skill Games",
+    "fighting": "Fighting Games",
+    "anime": "Anime Games",
+    "stickman": "Stickman Games",
+    "boy": "Games for Boys",
+    "popular": "Popular Games",
+    "video": "Video Games",
+    "keyboard": "Keyboard Games",
+    "mobile": "Mobile Games",
+    "pve": "PvE Games"
+  }
+}

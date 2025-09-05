@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "home": {
+      "title": "घर - लुडो खिलाड़ी",
+      "description": "LUDO खिलाड़ियों के होम पेज पर आपका स्वागत है।"
+    }
+  },
+  "footer": {
+    "getToKnowUs": "हम के बारे में जानें",
+    "about": "के बारे में",
+    "developers": "डेवलपर्स के लिए LUDO खिलाड़ी",
+    "kids": "लुडो खिलाड़ियों के बच्चे",
+    "jobs": "नौकरियां",
+    "privacyAndTerms": "गोपनीयता और शर्तें",
+    "privacyCenter": "गोपनीयता केंद्र",
+    "helpAndSupport": "सहायता और समर्थन",
+    "faq": "उपवास",
+    "contact": "संपर्क"
+  },
+  "others": {
+    "popularThisWeek": "इस सप्ताह लोकप्रिय",
+    "recentlyPlayed": "हाल ही में खेला गया",
+    "whatAreYouPlayingToday": "आज आप क्या खेल रहे हैं?"
+  },
+  "categories": {
+    "twoPlayer": "2 प्लेयर गेम्स",
+    "car": "कार खेल",
+    "roblox": "Roblox खेल",
+    "horror": "हॉरर गेम्स",
+    "shooting": "शूटिंग खेल",
+    "minecraft": "Minecraft खेल",
+    "football": "फुटबॉल खेल",
+    "brainrot": "ब्रेनरोट गेम्स",
+    "multiplayer": "मल्टीप्लेयर खेल",
+    "music": "संगीत खेल",
+    "scary": "डरावना खेल",
+    "gta": "जीटीए खेल",
+    "dressToImpress": "खेल को प्रभावित करने के लिए पोशाक",
+    "makeOver": "मेकओवर गेम्स",
+    "makeUp": "खेल बनाना",
+    "new": "नया खेल",
+    "cricket": "क्रिकेट खेल",
+    "cozy": "आरामदायक खेल",
+    "racing": "रेसिंग गेम्स",
+    "girls": "लड़कियों के लिए खेल",
+    "puzzle": "पहेली खेल",
+    "cooking": "खाना पकाने का खेल",
+    "obby": "ओबीबी खेल",
+    "simulation": "सिमुलेशन खेल",
+    "adventure": "साहसिक खेल",
+    "platform": "प्लेटफ़ॉर्म गेम्स",
+    "action": "एक्शन गेम्स",
+    "skill": "कौशल वाले गेम",
+    "fighting": "फाइटिंग गेम्स",
+    "anime": "एनीमे खेल",
+    "stickman": "स्टिकमैन गेम्स",
+    "boy": "लड़कों के लिए खेल लड़कों के लिए खेल",
+    "popular": "लोकप्रिय खेल",
+    "video": "वीडियो गेम",
+    "keyboard": "कीबोर्ड खेल",
+    "mobile": "मोबाइल गेम्स",
+    "pve": "PVE गेम्स"
+  }
+}

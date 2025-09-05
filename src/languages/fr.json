@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "home": {
+      "title": "Accueil - Ludo Players",
+      "description": "Bienvenue sur la page d'accueil des joueurs de Ludo."
+    }
+  },
+  "footer": {
+    "getToKnowUs": "Apprenez à nous connaître",
+    "about": "À propos",
+    "developers": "Players Ludo pour les développeurs",
+    "kids": "Ludo joue des enfants",
+    "jobs": "Emplois",
+    "privacyAndTerms": "Confidentialité et termes",
+    "privacyCenter": "Centre de confidentialité",
+    "helpAndSupport": "Aide et soutien",
+    "faq": "FAQ",
+    "contact": "Contact"
+  },
+  "others": {
+    "popularThisWeek": "Populaire cette semaine",
+    "recentlyPlayed": "Récemment joué",
+    "whatAreYouPlayingToday": "Que jouez-vous aujourd'hui?"
+  },
+  "categories": {
+    "twoPlayer": "Jeux à 2 joueurs",
+    "car": "Jeux de voitures",
+    "roblox": "Jeux Roblox",
+    "horror": "Jeux d'horreur",
+    "shooting": "Jeux de tir",
+    "minecraft": "Jeux Minecraft",
+    "football": "Matchs de football",
+    "brainrot": "Jeux de cerveau",
+    "multiplayer": "Jeux multijoueurs",
+    "music": "Jeux de musique",
+    "scary": "Jeux effrayants",
+    "gta": "Jeux GTA",
+    "dressToImpress": "Habiller pour impressionner les jeux",
+    "makeOver": "Jeux de relooking",
+    "makeUp": "Maquillage des jeux",
+    "new": "Nouveaux jeux",
+    "cricket": "Jeux de cricket",
+    "cozy": "Jeux confortables",
+    "racing": "Jeux de course",
+    "girls": "Jeux pour filles",
+    "puzzle": "Jeux de puzzle",
+    "cooking": "Jeux de cuisine",
+    "obby": "Jeux obby",
+    "simulation": "Jeux de simulation",
+    "adventure": "Jeux d'aventure",
+    "platform": "Jeux de plate-forme",
+    "action": "Jeux d'action",
+    "skill": "Jeux de compétence",
+    "fighting": "Jeux de combat",
+    "anime": "Jeux d'anime",
+    "stickman": "Jeux de bâton",
+    "boy": "Jeux pour garçons",
+    "popular": "Jeux populaires",
+    "video": "Jeux vidéo",
+    "keyboard": "Jeux de clavier",
+    "mobile": "Jeux mobiles",
+    "pve": "Jeux PVE"
+  }
+}
